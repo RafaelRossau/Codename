@@ -40,8 +40,16 @@ margin-top: 50px;
 margin-left: 50px;
 width: 100px;
 height: 50px;
-background-color: white;
+background-image: url("img/cardspaper.jpg");
+background-size: cover;
+align-items: center;
 }
 .row{
     
+}
+.card_label{
+    display:flex;
+    background-color: white;
+    width: 5px;
+    height: 5px;
 }
