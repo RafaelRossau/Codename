@@ -1,0 +1,26 @@
+#div_dad{
+    display: flex;
+    height: 920px;
+    width: 1905px;
+}
+
+#principal_dad{
+    display: flex;
+    height: 100%;
+    width: 100%;
+    justify-content: center;
+    background-image: url("img/background.webp");
+    background-size: cover;
+
+}
+
+.elementSquare{
+margin-top: 50px;
+margin-left: 50px;
+width: 100px;
+height: 50px;
+background-color: white;
+}
+.row{
+    
+}
